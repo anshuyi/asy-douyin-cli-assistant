@@ -2,7 +2,15 @@
 
 安十一制作的 Codex Skill，通过抖音开放平台的官方 CLI 操作你自己授权的账号。你可以让它总结视频、找回收藏、分析观众的问题，或在确认后提交作品和回复。
 
-## 安装
+## 复制给 AI，一句话安装
+
+复制下面这句话，发给你电脑上的 Codex。
+
+```text
+请帮我安装这个抖音 CLI 创作助手：https://github.com/anshuyi/asy-douyin-cli-assistant ，按仓库说明安装 Skill 和抖音官方 CLI，完成后把官方登录二维码展示给我，等我用自己的抖音 App 扫码并确认授权后，再帮我核对登录是否成功。
+```
+
+## 手动安装
 
 1. 根据[抖音开放平台安装指南](https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md)安装官方客户端 `douyin-open-cli`。
 2. 在 [Releases 下载 Skill 安装包](https://github.com/anshuyi/asy-douyin-cli-assistant/releases/latest)，解压后将整个 `douyin-cli-assistant` 文件夹放入 Codex 的 skills 目录。Windows 默认位置为 `%USERPROFILE%\.codex\skills\`，macOS 和 Linux 默认为 `~/.codex/skills/`。也可以直接复制本仓库的同名文件夹。
