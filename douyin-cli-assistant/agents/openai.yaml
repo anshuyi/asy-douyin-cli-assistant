@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音 CLI 创作助手"
+  short_description: "总结自己的抖音作品，找回浏览和收藏，分析评论，准备投稿与互动"
+  default_prompt: "用 $douyin-cli-assistant 总结我最近发布的三条抖音作品，并列出观众在评论里问得最多的问题。"
